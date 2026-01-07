@@ -1,0 +1,998 @@
+{
+    "IAT Level 1": {
+      "description": "Information Assurance Technical Level I - Entry-level technical positions responsible for implementing and maintaining IT systems with security configurations.",
+      "certifications": [
+        {
+          "name": "A+",
+          "fullName": "CompTIA A+ Certification",
+          "vendor": "CompTIA",
+          "examCost": "$246 per exam (2 exams required)",
+          "studyTime": "4-6 weeks",
+          "training": [
+            "CompTIA CertMaster Learn for A+",
+            "Professor Messer's A+ Training Course (Free)",
+            "Pluralsight CompTIA A+ Learning Path",
+            "TestOut PC Pro Certification"
+          ]
+        },
+        {
+          "name": "CCNA-Security",
+          "fullName": "Cisco Certified Network Associate Security",
+          "vendor": "Cisco",
+          "examCost": "$330",
+          "studyTime": "8-12 weeks",
+          "training": [
+            "Cisco Networking Academy CCNA Security",
+            "CBT Nuggets CCNA Security Training",
+            "Udemy CCNA Security Complete Course"
+          ]
+        },
+        {
+          "name": "CND",
+          "fullName": "Certified Network Defender",
+          "vendor": "EC-Council",
+          "examCost": "$450",
+          "studyTime": "6-8 weeks",
+          "training": [
+            "EC-Council Official CND Training",
+            "iClass CND Certification Training",
+            "InfoSec Institute CND Boot Camp"
+          ]
+        },
+        {
+          "name": "Network+",
+          "fullName": "CompTIA Network+ Certification",
+          "vendor": "CompTIA",
+          "examCost": "$358",
+          "studyTime": "4-6 weeks",
+          "training": [
+            "CompTIA CertMaster Learn for Network+",
+            "Professor Messer's Network+ Training Course (Free)",
+            "Pluralsight CompTIA Network+ Learning Path"
+          ]
+        },
+        {
+          "name": "SSCP",
+          "fullName": "Systems Security Certified Practitioner",
+          "vendor": "(ISC)²",
+          "examCost": "$249",
+          "studyTime": "6-8 weeks",
+          "training": [
+            "(ISC)² Official SSCP Training",
+            "Cybrary SSCP Certification Prep",
+            "LinkedIn Learning SSCP Cert Prep"
+          ]
+        }
+      ]
+    },
+  
+    "IAT Level 2": {
+      "description": "Information Assurance Technical Level II - Mid-level technical positions requiring more advanced security implementation and assessment capabilities.",
+      "certifications": [
+        {
+          "name": "CCNA Security",
+          "fullName": "Cisco Certified Network Associate Security",
+          "vendor": "Cisco",
+          "examCost": "$330",
+          "studyTime": "8-12 weeks",
+          "training": [
+            "Cisco Networking Academy CCNA Security",
+            "CBT Nuggets CCNA Security Training",
+            "Pluralsight Cisco Security Learning Path"
+          ]
+        },
+        {
+          "name": "CySA+",
+          "fullName": "CompTIA Cybersecurity Analyst+",
+          "vendor": "CompTIA",
+          "examCost": "$392",
+          "studyTime": "8-10 weeks",
+          "training": [
+            "CompTIA CertMaster Learn for CySA+",
+            "Pluralsight CySA+ Learning Path",
+            "SANS SEC401: Security Essentials Bootcamp",
+            {
+              "name": "GuidePoint Security Training Programs",
+              "url": "https://www.guidepointsecurity.com/gpsu/"
+            }
+          ]
+        },
+        {
+          "name": "GICSP",
+          "fullName": "Global Industrial Cyber Security Professional",
+          "vendor": "GIAC",
+          "examCost": "$949",
+          "studyTime": "10-14 weeks",
+          "training": [
+            "SANS ICS515: ICS Visibility, Detection, and Response",
+            "SANS ICS410: ICS/SCADA Security Essentials"
+          ]
+        },
+        {
+          "name": "GSEC",
+          "fullName": "GIAC Security Essentials",
+          "vendor": "GIAC",
+          "examCost": "$949",
+          "studyTime": "10-12 weeks",
+          "training": [
+            "SANS SEC401: Security Essentials Bootcamp Style",
+            "GIAC GSEC Self-Study Materials"
+          ]
+        },
+        {
+          "name": "Security+",
+          "fullName": "CompTIA Security+ Certification",
+          "vendor": "CompTIA",
+          "examCost": "$392",
+          "studyTime": "4-8 weeks",
+          "training": [
+            "CompTIA CertMaster Learn for Security+",
+            "Professor Messer's Security+ Training Course (Free)",
+            "Pluralsight CompTIA Security+ Learning Path",
+            {
+              "name": "GuidePoint Security Awareness Programs",
+              "url": "https://www.guidepointsecurity.com/security-awareness-education/"
+            }
+          ]
+        },
+        {
+          "name": "CND",
+          "fullName": "Certified Network Defender",
+          "vendor": "EC-Council",
+          "examCost": "$450",
+          "studyTime": "6-8 weeks",
+          "training": [
+            "EC-Council Official CND Training",
+            "iClass CND Certification Training"
+          ]
+        },
+        {
+          "name": "SSCP",
+          "fullName": "Systems Security Certified Practitioner",
+          "vendor": "(ISC)²",
+          "examCost": "$249",
+          "studyTime": "6-8 weeks",
+          "training": [
+            "(ISC)² Official SSCP Training",
+            "Cybrary SSCP Certification Prep"
+          ]
+        }
+      ]
+    },
+  
+    "IAT Level 3": {
+      "description": "Information Assurance Technical Level III - Senior technical positions requiring expert-level security knowledge for enterprise systems and architectures.",
+      "certifications": [
+        {
+          "name": "CASP+",
+          "fullName": "CompTIA Advanced Security Practitioner+",
+          "vendor": "CompTIA",
+          "examCost": "$494",
+          "studyTime": "10-14 weeks",
+          "training": [
+            "CompTIA CertMaster Learn for CASP+",
+            "Pluralsight CASP+ Learning Path",
+            "LinkedIn Learning CASP+ Cert Prep",
+            "ITProTV CASP+ Training"
+          ]
+        },
+        {
+          "name": "CCNP Security",
+          "fullName": "Cisco Certified Network Professional Security",
+          "vendor": "Cisco",
+          "examCost": "$400 core + $300 concentration",
+          "studyTime": "16-24 weeks",
+          "training": [
+            "Cisco Networking Academy CCNP Security",
+            "CBT Nuggets CCNP Security Training",
+            "INE CCNP Security Training"
+          ]
+        },
+        {
+          "name": "CISA",
+          "fullName": "Certified Information Systems Auditor",
+          "vendor": "ISACA",
+          "examCost": "$575 (members) / $760 (non-members)",
+          "studyTime": "12-16 weeks",
+          "training": [
+            "ISACA Official CISA Review Course",
+            "Pluralsight CISA Learning Path",
+            "Cybrary CISA Certification Training"
+          ]
+        },
+        {
+          "name": "CISSP",
+          "fullName": "Certified Information Systems Security Professional",
+          "vendor": "(ISC)²",
+          "examCost": "$749",
+          "studyTime": "12-20 weeks",
+          "training": [
+            "(ISC)² Official CISSP Training",
+            "SANS MGT414: SANS Training Program for CISSP",
+            "Pluralsight CISSP Learning Path",
+            {
+              "name": "GuidePoint Security Professional Services",
+              "url": "https://www.guidepointsecurity.com/services/"
+            }
+          ]
+        },
+        {
+          "name": "GCED",
+          "fullName": "GIAC Certified Enterprise Defender",
+          "vendor": "GIAC",
+          "examCost": "$949",
+          "studyTime": "10-14 weeks",
+          "training": [
+            "SANS SEC501: Advanced Security Essentials",
+            "GIAC GCED Self-Study Materials"
+          ]
+        },
+        {
+          "name": "GCIH",
+          "fullName": "GIAC Certified Incident Handler",
+          "vendor": "GIAC",
+          "examCost": "$949",
+          "studyTime": "10-14 weeks",
+          "training": [
+            "SANS SEC504: Hacker Tools, Techniques, and Incident Handling",
+            "GIAC GCIH Self-Study Materials",
+            {
+              "name": "GuidePoint Incident Response Services",
+              "url": "https://www.guidepointsecurity.com/incident-response-and-threat-intelligence/"
+            }
+          ]
+        },
+        {
+          "name": "CCSP",
+          "fullName": "Certified Cloud Security Professional",
+          "vendor": "(ISC)²",
+          "examCost": "$599",
+          "studyTime": "10-14 weeks",
+          "training": [
+            "(ISC)² Official CCSP Training",
+            "Pluralsight CCSP Learning Path",
+            "A Cloud Guru CCSP Preparation",
+            {
+              "name": "GuidePoint Cloud Security Services",
+              "url": "https://www.guidepointsecurity.com/cloud-security-services/"
+            }
+          ]
+        }
+      ]
+    },
+  
+    "IAM Level 1": {
+      "description": "Information Assurance Management Level I - Entry-level management positions focused on security program administration and oversight.",
+      "certifications": [
+        {
+          "name": "CAP",
+          "fullName": "Certified Authorization Professional",
+          "vendor": "(ISC)²",
+          "examCost": "$599",
+          "studyTime": "8-10 weeks",
+          "training": [
+            "(ISC)² Official CAP Training",
+            "Cybrary CAP Certification Prep",
+            "Learning Tree CAP Certification Course"
+          ]
+        },
+        {
+          "name": "CND",
+          "fullName": "Certified Network Defender",
+          "vendor": "EC-Council",
+          "examCost": "$450",
+          "studyTime": "6-8 weeks",
+          "training": [
+            "EC-Council Official CND Training",
+            "iClass CND Certification Training"
+          ]
+        },
+        {
+          "name": "Cloud+",
+          "fullName": "CompTIA Cloud+ Certification",
+          "vendor": "CompTIA",
+          "examCost": "$358",
+          "studyTime": "6-8 weeks",
+          "training": [
+            "CompTIA CertMaster Learn for Cloud+",
+            "Pluralsight CompTIA Cloud+ Learning Path",
+            "A Cloud Guru CompTIA Cloud+ Course"
+          ]
+        },
+        {
+          "name": "GSLC",
+          "fullName": "GIAC Security Leadership",
+          "vendor": "GIAC",
+          "examCost": "$949",
+          "studyTime": "10-12 weeks",
+          "training": [
+            "SANS MGT512: Security Leadership Essentials for Managers",
+            "GIAC GSLC Self-Study Materials"
+          ]
+        },
+        {
+          "name": "Security+",
+          "fullName": "CompTIA Security+ Certification",
+          "vendor": "CompTIA",
+          "examCost": "$392",
+          "studyTime": "4-8 weeks",
+          "training": [
+            "CompTIA CertMaster Learn for Security+",
+            "Professor Messer's Security+ Training Course (Free)",
+            "Pluralsight CompTIA Security+ Learning Path"
+          ]
+        }
+      ]
+    },
+  
+    "IAM Level 2": {
+      "description": "Information Assurance Management Level II - Mid-level management positions requiring security program development and risk management expertise.",
+      "certifications": [
+        {
+          "name": "CAP",
+          "fullName": "Certified Authorization Professional",
+          "vendor": "(ISC)²",
+          "examCost": "$599",
+          "studyTime": "8-10 weeks",
+          "training": [
+            "(ISC)² Official CAP Training",
+            "Cybrary CAP Certification Prep"
+          ]
+        },
+        {
+          "name": "CASP+",
+          "fullName": "CompTIA Advanced Security Practitioner+",
+          "vendor": "CompTIA",
+          "examCost": "$494",
+          "studyTime": "10-14 weeks",
+          "training": [
+            "CompTIA CertMaster Learn for CASP+",
+            "Pluralsight CASP+ Learning Path"
+          ]
+        },
+        {
+          "name": "CISM",
+          "fullName": "Certified Information Security Manager",
+          "vendor": "ISACA",
+          "examCost": "$575 (members) / $760 (non-members)",
+          "studyTime": "10-14 weeks",
+          "training": [
+            "ISACA Official CISM Review Course",
+            "Pluralsight CISM Learning Path",
+            "Cybrary CISM Certification Training",
+            {
+              "name": "GuidePoint GRC Services",
+              "url": "https://www.guidepointsecurity.com/governance-risk-management-and-compliance/"
+            }
+          ]
+        },
+        {
+          "name": "CISSP",
+          "fullName": "Certified Information Systems Security Professional",
+          "vendor": "(ISC)²",
+          "examCost": "$749",
+          "studyTime": "12-20 weeks",
+          "training": [
+            "(ISC)² Official CISSP Training",
+            "SANS MGT414: SANS Training Program for CISSP",
+            "Pluralsight CISSP Learning Path"
+          ]
+        },
+        {
+          "name": "GSLC",
+          "fullName": "GIAC Security Leadership",
+          "vendor": "GIAC",
+          "examCost": "$949",
+          "studyTime": "10-12 weeks",
+          "training": [
+            "SANS MGT512: Security Leadership Essentials for Managers"
+          ]
+        },
+        {
+          "name": "CCISO",
+          "fullName": "Certified Chief Information Security Officer",
+          "vendor": "EC-Council",
+          "examCost": "$599",
+          "studyTime": "12-16 weeks",
+          "training": [
+            "EC-Council Official CCISO Training",
+            "InfoSec Institute CCISO Boot Camp"
+          ]
+        }
+      ]
+    },
+  
+    "IAM Level 3": {
+      "description": "Information Assurance Management Level III - Senior management positions requiring strategic security leadership and enterprise risk governance.",
+      "certifications": [
+        {
+          "name": "CISM",
+          "fullName": "Certified Information Security Manager",
+          "vendor": "ISACA",
+          "examCost": "$575 (members) / $760 (non-members)",
+          "studyTime": "10-14 weeks",
+          "training": [
+            "ISACA Official CISM Review Course",
+            "Pluralsight CISM Learning Path",
+            "Cybrary CISM Certification Training",
+            {
+              "name": "GuidePoint CISO as a Service",
+              "url": "https://www.guidepointsecurity.com/ciso-as-a-service/"
+            }
+          ]
+        },
+        {
+          "name": "CISSP",
+          "fullName": "Certified Information Systems Security Professional",
+          "vendor": "(ISC)²",
+          "examCost": "$749",
+          "studyTime": "12-20 weeks",
+          "training": [
+            "(ISC)² Official CISSP Training",
+            "SANS MGT414: SANS Training Program for CISSP",
+            "Pluralsight CISSP Learning Path"
+          ]
+        },
+        {
+          "name": "GSLC",
+          "fullName": "GIAC Security Leadership",
+          "vendor": "GIAC",
+          "examCost": "$949",
+          "studyTime": "10-12 weeks",
+          "training": [
+            "SANS MGT512: Security Leadership Essentials for Managers"
+          ]
+        },
+        {
+          "name": "CCISO",
+          "fullName": "Certified Chief Information Security Officer",
+          "vendor": "EC-Council",
+          "examCost": "$599",
+          "studyTime": "12-16 weeks",
+          "training": [
+            "EC-Council Official CCISO Training",
+            "InfoSec Institute CCISO Boot Camp"
+          ]
+        }
+      ]
+    },
+  
+    "IASAE 1": {
+      "description": "Information Assurance System Architect and Engineer Level I - Entry-level positions focused on secure system design and architecture.",
+      "certifications": [
+        {
+          "name": "CASP+",
+          "fullName": "CompTIA Advanced Security Practitioner+",
+          "vendor": "CompTIA",
+          "examCost": "$494",
+          "studyTime": "10-14 weeks",
+          "training": [
+            "CompTIA CertMaster Learn for CASP+",
+            "Pluralsight CASP+ Learning Path"
+          ]
+        },
+        {
+          "name": "CISSP",
+          "fullName": "Certified Information Systems Security Professional",
+          "vendor": "(ISC)²",
+          "examCost": "$749",
+          "studyTime": "12-20 weeks",
+          "training": [
+            "(ISC)² Official CISSP Training",
+            "SANS MGT414: SANS Training Program for CISSP"
+          ]
+        },
+        {
+          "name": "CSSLP",
+          "fullName": "Certified Secure Software Lifecycle Professional",
+          "vendor": "(ISC)²",
+          "examCost": "$599",
+          "studyTime": "10-12 weeks",
+          "training": [
+            "(ISC)² Official CSSLP Training",
+            "Pluralsight CSSLP Learning Path",
+            {
+              "name": "GuidePoint Application Security Services",
+              "url": "https://www.guidepointsecurity.com/application-security/"
+            }
+          ]
+        }
+      ]
+    },
+  
+    "IASAE 2": {
+      "description": "Information Assurance System Architect and Engineer Level II - Mid-level positions requiring advanced secure architecture and engineering capabilities.",
+      "certifications": [
+        {
+          "name": "CASP+",
+          "fullName": "CompTIA Advanced Security Practitioner+",
+          "vendor": "CompTIA",
+          "examCost": "$494",
+          "studyTime": "10-14 weeks",
+          "training": [
+            "CompTIA CertMaster Learn for CASP+",
+            "Pluralsight CASP+ Learning Path"
+          ]
+        },
+        {
+          "name": "CISSP",
+          "fullName": "Certified Information Systems Security Professional",
+          "vendor": "(ISC)²",
+          "examCost": "$749",
+          "studyTime": "12-20 weeks",
+          "training": [
+            "(ISC)² Official CISSP Training",
+            "SANS MGT414: SANS Training Program for CISSP"
+          ]
+        },
+        {
+          "name": "CSSLP",
+          "fullName": "Certified Secure Software Lifecycle Professional",
+          "vendor": "(ISC)²",
+          "examCost": "$599",
+          "studyTime": "10-12 weeks",
+          "training": [
+            "(ISC)² Official CSSLP Training",
+            "Pluralsight CSSLP Learning Path"
+          ]
+        },
+        {
+          "name": "ISSEP",
+          "fullName": "Information Systems Security Engineering Professional",
+          "vendor": "(ISC)²",
+          "examCost": "$599 (requires CISSP)",
+          "studyTime": "8-10 weeks",
+          "training": [
+            "(ISC)² Official ISSEP Training",
+            "Learning Tree ISSEP Certification Course"
+          ]
+        },
+        {
+          "name": "ISSAP",
+          "fullName": "Information Systems Security Architecture Professional",
+          "vendor": "(ISC)²",
+          "examCost": "$599 (requires CISSP)",
+          "studyTime": "8-10 weeks",
+          "training": [
+            "(ISC)² Official ISSAP Training",
+            "SANS SEC566: Implementing and Auditing Security Frameworks"
+          ]
+        }
+      ]
+    },
+  
+    "IASAE 3": {
+      "description": "Information Assurance System Architect and Engineer Level III - Senior positions requiring expert-level enterprise security architecture leadership.",
+      "certifications": [
+        {
+          "name": "CISSP-ISSAP",
+          "fullName": "CISSP - Information Systems Security Architecture Professional",
+          "vendor": "(ISC)²",
+          "examCost": "$599 (requires CISSP)",
+          "studyTime": "8-12 weeks",
+          "training": [
+            "(ISC)² Official ISSAP Training",
+            "SANS SEC566: Implementing and Auditing Security Frameworks",
+            {
+              "name": "GuidePoint Security Architecture Review",
+              "url": "https://www.guidepointsecurity.com/security-architecture-review/"
+            }
+          ]
+        },
+        {
+          "name": "CISSP-ISSEP",
+          "fullName": "CISSP - Information Systems Security Engineering Professional",
+          "vendor": "(ISC)²",
+          "examCost": "$599 (requires CISSP)",
+          "studyTime": "8-12 weeks",
+          "training": [
+            "(ISC)² Official ISSEP Training",
+            "Learning Tree ISSEP Certification Course"
+          ]
+        }
+      ]
+    },
+  
+    "CSSP Analyst": {
+      "description": "Cyber Security Service Provider Analyst - Positions focused on monitoring, analyzing, and responding to cybersecurity events and incidents.",
+      "certifications": [
+        {
+          "name": "CEH",
+          "fullName": "Certified Ethical Hacker",
+          "vendor": "EC-Council",
+          "examCost": "$550",
+          "studyTime": "8-12 weeks",
+          "training": [
+            "EC-Council Official CEH Training",
+            "InfoSec Institute CEH Boot Camp",
+            "Cybrary CEH Certification Prep"
+          ]
+        },
+        {
+          "name": "CySA+",
+          "fullName": "CompTIA Cybersecurity Analyst+",
+          "vendor": "CompTIA",
+          "examCost": "$392",
+          "studyTime": "8-10 weeks",
+          "training": [
+            "CompTIA CertMaster Learn for CySA+",
+            "Pluralsight CySA+ Learning Path",
+            {
+              "name": "GuidePoint Security Operations Services",
+              "url": "https://www.guidepointsecurity.com/security-operations/"
+            }
+          ]
+        },
+        {
+          "name": "GCIH",
+          "fullName": "GIAC Certified Incident Handler",
+          "vendor": "GIAC",
+          "examCost": "$949",
+          "studyTime": "10-14 weeks",
+          "training": [
+            "SANS SEC504: Hacker Tools, Techniques, and Incident Handling"
+          ]
+        },
+        {
+          "name": "GCIA",
+          "fullName": "GIAC Certified Intrusion Analyst",
+          "vendor": "GIAC",
+          "examCost": "$949",
+          "studyTime": "10-14 weeks",
+          "training": [
+            "SANS SEC503: Network Monitoring and Threat Detection In-Depth"
+          ]
+        },
+        {
+          "name": "CFR",
+          "fullName": "CyberSec First Responder",
+          "vendor": "Logical Operations",
+          "examCost": "$370",
+          "studyTime": "6-8 weeks",
+          "training": [
+            "CertNexus Official CFR Training",
+            "Logical Operations CFR Course"
+          ]
+        },
+        {
+          "name": "CCNA Security",
+          "fullName": "Cisco Certified Network Associate Security",
+          "vendor": "Cisco",
+          "examCost": "$330",
+          "studyTime": "8-12 weeks",
+          "training": [
+            "Cisco Networking Academy CCNA Security",
+            "CBT Nuggets CCNA Security Training"
+          ]
+        },
+        {
+          "name": "PenTest+",
+          "fullName": "CompTIA PenTest+ Certification",
+          "vendor": "CompTIA",
+          "examCost": "$392",
+          "studyTime": "8-10 weeks",
+          "training": [
+            "CompTIA CertMaster Learn for PenTest+",
+            "Pluralsight CompTIA PenTest+ Learning Path"
+          ]
+        }
+      ]
+    },
+  
+    "CSSP Infrastructure Support": {
+      "description": "Cyber Security Service Provider Infrastructure Support - Positions focused on implementing and maintaining secure infrastructure components.",
+      "certifications": [
+        {
+          "name": "CEH",
+          "fullName": "Certified Ethical Hacker",
+          "vendor": "EC-Council",
+          "examCost": "$550",
+          "studyTime": "8-12 weeks",
+          "training": [
+            "EC-Council Official CEH Training",
+            "InfoSec Institute CEH Boot Camp"
+          ]
+        },
+        {
+          "name": "CySA+",
+          "fullName": "CompTIA Cybersecurity Analyst+",
+          "vendor": "CompTIA",
+          "examCost": "$392",
+          "studyTime": "8-10 weeks",
+          "training": [
+            "CompTIA CertMaster Learn for CySA+",
+            "Pluralsight CySA+ Learning Path"
+          ]
+        },
+        {
+          "name": "SSCP",
+          "fullName": "Systems Security Certified Practitioner",
+          "vendor": "(ISC)²",
+          "examCost": "$249",
+          "studyTime": "6-8 weeks",
+          "training": [
+            "(ISC)² Official SSCP Training",
+            "Cybrary SSCP Certification Prep"
+          ]
+        },
+        {
+          "name": "CHFI",
+          "fullName": "Computer Hacking Forensic Investigator",
+          "vendor": "EC-Council",
+          "examCost": "$550",
+          "studyTime": "8-12 weeks",
+          "training": [
+            "EC-Council Official CHFI Training",
+            "InfoSec Institute CHFI Boot Camp"
+          ]
+        },
+        {
+          "name": "CFR",
+          "fullName": "CyberSec First Responder",
+          "vendor": "Logical Operations",
+          "examCost": "$370",
+          "studyTime": "6-8 weeks",
+          "training": [
+            "CertNexus Official CFR Training"
+          ]
+        },
+        {
+          "name": "CCNA Security",
+          "fullName": "Cisco Certified Network Associate Security",
+          "vendor": "Cisco",
+          "examCost": "$330",
+          "studyTime": "8-12 weeks",
+          "training": [
+            "Cisco Networking Academy CCNA Security",
+            {
+              "name": "GuidePoint Network Security Services",
+              "url": "https://www.guidepointsecurity.com/network-and-infrastructure-security/"
+            }
+          ]
+        }
+      ]
+    },
+  
+    "CSSP Incident Responder": {
+      "description": "Cyber Security Service Provider Incident Responder - Positions focused on detecting, analyzing, and responding to cybersecurity incidents.",
+      "certifications": [
+        {
+          "name": "CEH",
+          "fullName": "Certified Ethical Hacker",
+          "vendor": "EC-Council",
+          "examCost": "$550",
+          "studyTime": "8-12 weeks",
+          "training": [
+            "EC-Council Official CEH Training",
+            "InfoSec Institute CEH Boot Camp"
+          ]
+        },
+        {
+          "name": "CySA+",
+          "fullName": "CompTIA Cybersecurity Analyst+",
+          "vendor": "CompTIA",
+          "examCost": "$392",
+          "studyTime": "8-10 weeks",
+          "training": [
+            "CompTIA CertMaster Learn for CySA+",
+            "Pluralsight CySA+ Learning Path"
+          ]
+        },
+        {
+          "name": "GCIH",
+          "fullName": "GIAC Certified Incident Handler",
+          "vendor": "GIAC",
+          "examCost": "$949",
+          "studyTime": "10-14 weeks",
+          "training": [
+            "SANS SEC504: Hacker Tools, Techniques, and Incident Handling",
+            {
+              "name": "GuidePoint Incident Response Services",
+              "url": "https://www.guidepointsecurity.com/incident-response-services/"
+            }
+          ]
+        },
+        {
+          "name": "GCFA",
+          "fullName": "GIAC Certified Forensic Analyst",
+          "vendor": "GIAC",
+          "examCost": "$949",
+          "studyTime": "12-16 weeks",
+          "training": [
+            "SANS FOR508: Advanced Incident Response, Threat Hunting, and Digital Forensics",
+            {
+              "name": "GuidePoint Digital Forensics Services",
+              "url": "https://www.guidepointsecurity.com/digital-forensics-services/"
+            }
+          ]
+        },
+        {
+          "name": "CSIH",
+          "fullName": "Certified Computer Security Incident Handler",
+          "vendor": "CERT/SEI",
+          "examCost": "$2,500 (includes training)",
+          "studyTime": "1-2 weeks (intensive)",
+          "training": [
+            "SEI CERT Incident Handling Training"
+          ]
+        },
+        {
+          "name": "CFR",
+          "fullName": "CyberSec First Responder",
+          "vendor": "Logical Operations",
+          "examCost": "$370",
+          "studyTime": "6-8 weeks",
+          "training": [
+            "CertNexus Official CFR Training"
+          ]
+        },
+        {
+          "name": "CCNA Security",
+          "fullName": "Cisco Certified Network Associate Security",
+          "vendor": "Cisco",
+          "examCost": "$330",
+          "studyTime": "8-12 weeks",
+          "training": [
+            "Cisco Networking Academy CCNA Security"
+          ]
+        },
+        {
+          "name": "PenTest+",
+          "fullName": "CompTIA PenTest+ Certification",
+          "vendor": "CompTIA",
+          "examCost": "$392",
+          "studyTime": "8-10 weeks",
+          "training": [
+            "CompTIA CertMaster Learn for PenTest+"
+          ]
+        }
+      ]
+    },
+  
+    "CSSP Auditor": {
+      "description": "Cyber Security Service Provider Auditor - Positions focused on assessing and evaluating cybersecurity controls and compliance.",
+      "certifications": [
+        {
+          "name": "CEH",
+          "fullName": "Certified Ethical Hacker",
+          "vendor": "EC-Council",
+          "examCost": "$550",
+          "studyTime": "8-12 weeks",
+          "training": [
+            "EC-Council Official CEH Training",
+            "InfoSec Institute CEH Boot Camp"
+          ]
+        },
+        {
+          "name": "CySA+",
+          "fullName": "CompTIA Cybersecurity Analyst+",
+          "vendor": "CompTIA",
+          "examCost": "$392",
+          "studyTime": "8-10 weeks",
+          "training": [
+            "CompTIA CertMaster Learn for CySA+",
+            "Pluralsight CySA+ Learning Path"
+          ]
+        },
+        {
+          "name": "CISA",
+          "fullName": "Certified Information Systems Auditor",
+          "vendor": "ISACA",
+          "examCost": "$575 (members) / $760 (non-members)",
+          "studyTime": "12-16 weeks",
+          "training": [
+            "ISACA Official CISA Review Course",
+            "Pluralsight CISA Learning Path",
+            "Cybrary CISA Certification Training",
+            {
+              "name": "GuidePoint Compliance Assessment Services",
+              "url": "https://www.guidepointsecurity.com/compliance-assessment-and-advisory-services/"
+            }
+          ]
+        },
+        {
+          "name": "GSNA",
+          "fullName": "GIAC Systems and Network Auditor",
+          "vendor": "GIAC",
+          "examCost": "$949",
+          "studyTime": "10-14 weeks",
+          "training": [
+            "SANS AUD507: Auditing & Monitoring Networks, Perimeters & Systems"
+          ]
+        },
+        {
+          "name": "CFR",
+          "fullName": "CyberSec First Responder",
+          "vendor": "Logical Operations",
+          "examCost": "$370",
+          "studyTime": "6-8 weeks",
+          "training": [
+            "CertNexus Official CFR Training"
+          ]
+        },
+        {
+          "name": "CCNA Security",
+          "fullName": "Cisco Certified Network Associate Security",
+          "vendor": "Cisco",
+          "examCost": "$330",
+          "studyTime": "8-12 weeks",
+          "training": [
+            "Cisco Networking Academy CCNA Security"
+          ]
+        },
+        {
+          "name": "PenTest+",
+          "fullName": "CompTIA PenTest+ Certification",
+          "vendor": "CompTIA",
+          "examCost": "$392",
+          "studyTime": "8-10 weeks",
+          "training": [
+            "CompTIA CertMaster Learn for PenTest+",
+            {
+              "name": "GuidePoint Penetration Testing Services",
+              "url": "https://www.guidepointsecurity.com/penetration-testing/"
+            }
+          ]
+        }
+      ]
+    },
+  
+    "CSSP Manager": {
+      "description": "Cyber Security Service Provider Manager - Management positions overseeing cybersecurity service delivery and team operations.",
+      "certifications": [
+        {
+          "name": "CISM",
+          "fullName": "Certified Information Security Manager",
+          "vendor": "ISACA",
+          "examCost": "$575 (members) / $760 (non-members)",
+          "studyTime": "10-14 weeks",
+          "training": [
+            "ISACA Official CISM Review Course",
+            "Pluralsight CISM Learning Path",
+            "Cybrary CISM Certification Training",
+            {
+              "name": "GuidePoint Security Program Review",
+              "url": "https://www.guidepointsecurity.com/security-program-review-and-strategy/"
+            }
+          ]
+        },
+        {
+          "name": "CISSP",
+          "fullName": "Certified Information Systems Security Professional",
+          "vendor": "(ISC)²",
+          "examCost": "$749",
+          "studyTime": "12-20 weeks",
+          "training": [
+            "(ISC)² Official CISSP Training",
+            "SANS MGT414: SANS Training Program for CISSP",
+            "Pluralsight CISSP Learning Path"
+          ]
+        },
+        {
+          "name": "GSLC",
+          "fullName": "GIAC Security Leadership",
+          "vendor": "GIAC",
+          "examCost": "$949",
+          "studyTime": "10-12 weeks",
+          "training": [
+            "SANS MGT512: Security Leadership Essentials for Managers"
+          ]
+        },
+        {
+          "name": "CCISO",
+          "fullName": "Certified Chief Information Security Officer",
+          "vendor": "EC-Council",
+          "examCost": "$599",
+          "studyTime": "12-16 weeks",
+          "training": [
+            "EC-Council Official CCISO Training",
+            "InfoSec Institute CCISO Boot Camp",
+            {
+              "name": "GuidePoint CISO as a Service",
+              "url": "https://www.guidepointsecurity.com/ciso-as-a-service/"
+            }
+          ]
+        }
+      ]
+    }
+  }

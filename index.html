@@ -1,403 +1,127 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>DoD Cybersecurity Workforce Certifications - GuidePoint Security</title>
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    body {
-      font-family: Arial, Helvetica, sans-serif;
-      background: linear-gradient(180deg, #eef5ff 0%, #f8fbff 100%);
-      min-height: 100vh;
-      color: #0b0b1a;
-      line-height: 1.45;
-    }
-
-    .widget-container {
-      width: 100%;
-      padding: 32px 0;
-      position: relative;
-    }
-
-    .accent-bar-top {
-      width: 100%;
-      height: 4px;
-      background: linear-gradient(90deg, #3333FF 0%, #00C3E6 100%);
-      position: absolute;
-      top: 0;
-      left: 0;
-    }
-
-    .accent-bar-bottom {
-      width: 100%;
-      height: 4px;
-      background: linear-gradient(90deg, #00C3E6 0%, #3333FF 100%);
-      position: absolute;
-      bottom: 0;
-      left: 0;
-    }
-
-    .content-wrapper {
-      width: 90%;
-      max-width: 1400px;
-      margin: 0 auto;
-      padding: 0 18px;
-    }
-
-    /* Main Heading Styles */
-    .main-heading {
-      margin-bottom: 24px;
-      position: relative;
-      display: flex;
-      align-items: flex-start;
-    }
-
-    .heading-accent-bar {
-      width: 6px;
-      height: 50px;
-      background: #3333FF;
-      border-radius: 3px;
-      margin-right: 12px;
-      flex-shrink: 0;
-    }
-
-    .heading-text h1 {
-      margin: 0;
-      font-size: 26px;
-      color: #0F0F59;
-      font-weight: 700;
-    }
-
-    .heading-text .subheading {
-      font-size: 16px;
-      font-weight: 700;
-      color: #0b0b1a;
-      margin-top: 6px;
-    }
-
-    /* Card Styles */
-    .card {
-      background: #fff;
-      border-radius: 12px;
-      padding: 28px;
-      margin-bottom: 24px;
-      box-shadow: 0 4px 20px rgba(15, 15, 89, 0.08);
-      border: 2px solid #0F0F59;
-      position: relative;
-    }
-
-    .card-footer-accent {
-      position: absolute;
-      bottom: 0;
-      left: 0;
-      width: 100%;
-      height: 4px;
-      background: linear-gradient(90deg, #3333FF 0%, #00C3E6 100%);
-      border-radius: 0 0 10px 10px;
-    }
-
-    /* Badge Styles */
-    .badge {
-      display: inline-block;
-      background: #0F0F59;
-      color: #fff;
-      font-weight: 700;
-      font-size: 11px;
-      padding: 4px 10px;
-      border-radius: 4px;
-      margin-bottom: 16px;
-      text-transform: uppercase;
-      letter-spacing: 0.5px;
-    }
-
-    .badge-purple {
-      background: #4a3f7a;
-    }
-
-    .badge-green {
-      background: #2d5f40;
-    }
-
-    /* Description Text */
-    .description {
-      margin: 0 0 20px 0;
-      color: #6b7280;
-      font-size: 14px;
-      line-height: 1.6;
-    }
-
-    /* Dropdown Styles */
-    .dropdown-label {
-      display: block;
-      font-size: 14px;
-      font-weight: 700;
-      color: #0F0F59;
-      margin-bottom: 8px;
-    }
-
-    .dropdown-select {
-      width: 100%;
-      max-width: 400px;
-      padding: 12px 16px;
-      font-size: 14px;
-      font-family: Arial, Helvetica, sans-serif;
-      border: 2px solid #0F0F59;
-      border-radius: 8px;
-      background: #fff;
-      color: #0b0b1a;
-      cursor: pointer;
-      appearance: auto;
-      transition: border-color 0.2s ease, box-shadow 0.2s ease;
-    }
-
-    .dropdown-select:hover {
-      border-color: #3333FF;
-    }
-
-    .dropdown-select:focus {
-      outline: none;
-      border-color: #3333FF;
-      box-shadow: 0 0 0 3px rgba(51, 51, 255, 0.15);
-    }
-
-    /* Result Boxes */
-    .result-box {
-      border-radius: 8px;
-      padding: 20px;
-      margin-top: 24px;
-      transition: opacity 0.3s ease, transform 0.3s ease;
-    }
-
-    .result-box.hidden {
-      display: none;
-    }
-
-    .result-default {
-      background: #f8fbff;
-      border-left: 4px solid #00C3E6;
-    }
-
-    .result-default p {
-      margin: 0;
-      color: #6b7280;
-      font-size: 14px;
-      font-style: italic;
-    }
-
-    .result-8140 {
-      background: #f3f0ff;
-      border-left: 4px solid #4a3f7a;
-    }
-
-    .result-8140 p {
-      margin: 0;
-      color: #4a3f7a;
-      font-size: 15px;
-      font-weight: 600;
-      line-height: 1.6;
-    }
-
-    .result-8570 {
-      background: #f0f9f4;
-      border-left: 4px solid #2d5f40;
-    }
-
-    .result-8570 p {
-      margin: 0;
-      color: #2d5f40;
-      font-size: 15px;
-      font-weight: 600;
-      line-height: 1.6;
-    }
-
-    /* Divider */
-    .divider {
-      height: 2px;
-      background: linear-gradient(90deg, transparent 0%, #0F0F59 50%, transparent 100%);
-      margin: 28px 0;
-    }
-
-    /* Contact Card */
-    .contact-card {
-      padding: 22px;
-    }
-
-    .contact-header {
-      display: flex;
-      align-items: center;
-      margin-bottom: 10px;
-    }
-
-    .contact-icon {
-      width: 36px;
-      height: 36px;
-      background: #0F0F59;
-      border-radius: 8px;
-      margin-right: 12px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: #fff;
-      font-size: 16px;
-      font-weight: 700;
-    }
-
-    .contact-header h3 {
-      margin: 0;
-      font-size: 17px;
-      color: #0F0F59;
-      font-weight: 700;
-    }
-
-    .contact-text {
-      margin: 0 0 12px 0;
-      color: #6b7280;
-      font-size: 14px;
-      line-height: 1.6;
-    }
-
-    .contact-link {
-      color: #3333FF;
-      text-decoration: none;
-      font-weight: 700;
-      border-bottom: 2px solid #00C3E6;
-      transition: border-color 0.2s ease;
-    }
-
-    .contact-link:hover {
-      border-color: #3333FF;
-    }
-
-    /* Animation for result boxes */
-    @keyframes fadeIn {
-      from {
-        opacity: 0;
-        transform: translateY(-10px);
-      }
-      to {
-        opacity: 1;
-        transform: translateY(0);
-      }
-    }
-
-    .result-box:not(.hidden) {
-      animation: fadeIn 0.3s ease;
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DoD 8570/8140 Certification Guide | GuidePoint Security</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
-  <div class="widget-container">
-    <!-- Top accent bar -->
-    <div class="accent-bar-top"></div>
-
-    <div class="content-wrapper">
-      
-      <!-- Main heading with accent bar -->
-      <div class="main-heading">
-        <div class="heading-accent-bar"></div>
-        <div class="heading-text">
-          <h1>DoD Cybersecurity Workforce Certifications</h1>
-          <div class="subheading">Select a framework to view available certification paths.</div>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <span class="logo-text">GuidePoint</span>
+                    <span class="logo-accent">Security</span>
+                </div>
+                <nav class="nav">
+                    <a href="https://www.guidepointsecurity.com/gpsu/" target="_blank">GPSU Training</a>
+                    <a href="https://www.guidepointsecurity.com/contact-us/" target="_blank" class="btn-contact">Contact Us</a>
+                </nav>
+            </div>
         </div>
-      </div>
+    </header>
 
-      <!-- Main content card -->
-      <div class="card">
-        
-        <!-- Badge -->
-        <div class="badge">CERTIFICATION FRAMEWORK SELECTOR</div>
-
-        <p class="description">
-          The Department of Defense has established cybersecurity workforce certification requirements. Select a framework below to see the available certification levels and requirements.
-        </p>
-
-        <!-- Dropdown Selection Area -->
-        <div class="dropdown-container">
-          <label class="dropdown-label" for="dod-selector">Select Framework:</label>
-          <select id="dod-selector" class="dropdown-select">
-            <option value="">-- Select a Framework --</option>
-            <option value="8140">DoD 8140</option>
-            <option value="8570">DoD 8570</option>
-          </select>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>DoD 8570/8140 <span class="highlight">Certification Guide</span></h1>
+            <p class="hero-subtitle">Find approved certifications and recommended training paths for your workforce category</p>
         </div>
+    </section>
 
-        <!-- Default State -->
-        <div id="result-default" class="result-box result-default">
-          <p>Please select a framework from the dropdown above to view certification details.</p>
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Selector Card -->
+            <div class="selector-card">
+                <label for="category-select" class="selector-label">Select Your Workforce Category</label>
+                <div class="select-wrapper">
+                    <select id="category-select">
+                        <option value="">-- Choose a Category --</option>
+                        <optgroup label="Information Assurance Technical (IAT)">
+                            <option value="IAT Level 1">IAT Level 1</option>
+                            <option value="IAT Level 2">IAT Level 2</option>
+                            <option value="IAT Level 3">IAT Level 3</option>
+                        </optgroup>
+                        <optgroup label="Information Assurance Management (IAM)">
+                            <option value="IAM Level 1">IAM Level 1</option>
+                            <option value="IAM Level 2">IAM Level 2</option>
+                            <option value="IAM Level 3">IAM Level 3</option>
+                        </optgroup>
+                        <optgroup label="Information Assurance System Architect & Engineer (IASAE)">
+                            <option value="IASAE 1">IASAE 1</option>
+                            <option value="IASAE 2">IASAE 2</option>
+                            <option value="IASAE 3">IASAE 3</option>
+                        </optgroup>
+                        <optgroup label="Cyber Security Service Provider (CSSP)">
+                            <option value="CSSP Analyst">CSSP Analyst</option>
+                            <option value="CSSP Infrastructure Support">CSSP Infrastructure Support</option>
+                            <option value="CSSP Incident Responder">CSSP Incident Responder</option>
+                            <option value="CSSP Auditor">CSSP Auditor</option>
+                            <option value="CSSP Manager">CSSP Manager</option>
+                        </optgroup>
+                    </select>
+                    <svg class="select-icon" viewBox="0 0 20 20" fill="currentColor">
+                        <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd" />
+                    </svg>
+                </div>
+            </div>
+
+            <!-- Results Section (hidden by default) -->
+            <div id="results-section" class="results-section hidden">
+                <!-- Category Header -->
+                <div class="category-header">
+                    <h2 id="category-title"></h2>
+                    <p id="category-description"></p>
+                </div>
+
+                <!-- Certifications Grid -->
+                <div id="certifications-grid" class="certifications-grid">
+                    <!-- Cards will be dynamically inserted here -->
+                </div>
+            </div>
+
+            <!-- Empty State -->
+            <div id="empty-state" class="empty-state">
+                <div class="empty-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                </div>
+                <h3>Select a Workforce Category</h3>
+                <p>Choose a category from the dropdown above to view approved certifications and recommended training options.</p>
+            </div>
         </div>
+    </main>
 
-        <!-- DoD 8140 Content -->
-        <div id="result-8140" class="result-box result-8140 hidden">
-          <div class="badge badge-purple">DoD 8140</div>
-          <p>Selections include: IAT Level 1, 2, 3 and IAM Level 1, 2, and 3</p>
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <span class="logo-text">GuidePoint</span>
+                        <span class="logo-accent">Security</span>
+                    </div>
+                    <p>Your Trusted Cybersecurity Advisor</p>
+                </div>
+                <div class="footer-links">
+                    <a href="https://www.guidepointsecurity.com/gpsu/" target="_blank">GPSU Training Programs</a>
+                    <a href="https://www.guidepointsecurity.com/careers/" target="_blank">Careers</a>
+                    <a href="https://www.guidepointsecurity.com/contact-us/" target="_blank">Contact Us</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 GuidePoint Security LLC. All rights reserved.</p>
+            </div>
         </div>
+    </footer>
 
-        <!-- DoD 8570 Content -->
-        <div id="result-8570" class="result-box result-8570 hidden">
-          <div class="badge badge-green">DoD 8570</div>
-          <p>This is still a work in progress.</p>
-        </div>
-
-      </div>
-
-      <!-- Divider -->
-      <div class="divider"></div>
-
-      <!-- Contact/Support Card -->
-      <div class="card contact-card">
-        <div class="card-footer-accent"></div>
-        
-        <div class="contact-header">
-          <div class="contact-icon">?</div>
-          <h3>Questions about DoD certifications?</h3>
-        </div>
-        
-        <p class="contact-text">
-          For guidance on which certification path is right for your role, or to discuss training options available through GuidePoint Security University, reach out to our team.
-        </p>
-        
-        <p class="contact-text">
-          Contact: <a href="mailto:GPSU@guidepointsecurity.com" class="contact-link">GPSU@guidepointsecurity.com</a>
-        </p>
-      </div>
-
-    </div>
-
-    <!-- Bottom accent bar -->
-    <div class="accent-bar-bottom"></div>
-  </div>
-
-  <script>
-    document.addEventListener('DOMContentLoaded', function() {
-      const selector = document.getElementById('dod-selector');
-      const resultDefault = document.getElementById('result-default');
-      const result8140 = document.getElementById('result-8140');f
-      const result8570 = document.getElementById('result-8570');
-
-      selector.addEventListener('change', function() {
-        const value = this.value;
-
-        // Hide all result boxes
-        resultDefault.classList.add('hidden');
-        result8140.classList.add('hidden');
-        result8570.classList.add('hidden');
-
-        // Show the appropriate result box
-        if (value === '') {
-          resultDefault.classList.remove('hidden');
-        } else if (value === '8140') {
-          result8140.classList.remove('hidden');
-        } else if (value === '8570') {
-          result8570.classList.remove('hidden');
-        }
-      });
-    });
-  </script>
+    <script src="script.js"></script>
 </body>
 </html>
